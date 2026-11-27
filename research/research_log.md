@@ -12,3 +12,4 @@
 - Batch 01: channel Shorts tab listed (99 videos, titles+views). yt-dlp per-video extraction fails on YouTube's bot check; not circumvented. /videos tab not yet examined.
 - Batch 00 hypothesis (science what-ifs) revised: channel is broader odd-facts. See batch_01.
 - Next: transcripts/durations/dates via owner Route B or C; thumbnails (i.ytimg.com reachable) for visual review.
+- Batch 02: all 99 frames fetched via i.ytimg.com oar2; 36 viewed in 3 contact sheets. These are video frames (mid-sentence captions), not designed thumbnails. See batch_02.
